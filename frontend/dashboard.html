@@ -1,0 +1,27 @@
+<h2>Pokémon Dashboard</h2>
+
+<button onclick="logout()">Logout</button>
+
+<h3>Add Card</h3>
+
+<input id="name" placeholder="Pokemon Name">
+
+<select id="type">
+  <option>Fire</option>
+  <option>Water</option>
+  <option>Earth</option>
+  <option>Electric</option>
+</select>
+
+<input type="file" id="image">
+
+<button onclick="addCard()">Save</button>
+
+<h3>Your Cards</h3>
+<div id="cardList"></div>
+
+<h3>Stats</h3>
+<canvas id="chart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
