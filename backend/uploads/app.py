@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 CORS(app, supports_credentials=True)
 
-app.secret_key = "supersecretkey"
+app.secret_key = "12344567890-abcdefg"
 
 UPLOAD_FOLDER = "uploads"
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
